@@ -13,7 +13,7 @@
     "@astrojs/sitemap": "^3.7.8",
     "astro": "^7.5.1",
     "contentful": "^11.12.10",
-    "marked": "^18.1.1",
+    "marked": "^18.4.1",
     "sass": "^1.106.1"
   },
   "devDependencies": {
