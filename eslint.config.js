@@ -2,7 +2,7 @@ import eslint from "@eslint/js";
 
 const config = [
   {
-    ignores: [".astro/**", "node_modules/**", "dist/**"],
+    ignores: [".astro/**", "node_modules/**", "dist/**", ".next/**"],
   },
   eslint.configs.recommended,
   {
